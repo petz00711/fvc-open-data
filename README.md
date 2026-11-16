@@ -23,8 +23,7 @@ These files are refreshed regularly from the live analysis. **Free to use under
 ## Fields of the stock lists
 
 `ticker`, `company`, `upside_pct` (gap from price to our fair value in %, positive = undervalued), `quality_score` (0 to 100),
-`price_local` (price in the listing currency), `evidence` (low, medium, high), `sector`, `country`, `url`, `currency`
-(currency of `price_local`) and `market_cap_usd_bn` (market cap in billions of US dollars).
+`evidence` (low, medium, high), `sector`, `country`, `url` and `currency` (the listing currency).
 `ticker` is the symbol at the stock's own exchange and is not unique worldwide (FLS is Flowserve in New York and FLSmidth in
 Copenhagen); `url` opens the listed company.
 `country` is the country of this listing, not always the company's home (NetEase in New York is `us`), and can be empty.
@@ -41,6 +40,10 @@ In the JSON files `kaufregeln` is an object with the keys `fv`, `qualitaet`, `tr
 
 **Fields added 2026-10-29:** `trend12`, `trend12_pct`, `trend_stufe` and `kaufregeln` (CSV: four `kaufregeln_*` columns),
 appended after the existing columns.
+
+**Change 2026-11-13:** the columns `price_local` and `market_cap_usd_bn` are no longer part of the files. They were raw
+market data of our data vendor, which we are not allowed to pass on under a free license. Our own figures (`upside_pct`,
+`quality_score`, `evidence`, uptrend and buy rules) stay; the live price is on each stock page behind `url`.
 
 **Correction 2026-11-02:** in the snapshots up to 2026-11-02, `url` opened a different company with the same ticker in 3 of the
 120 rows (FLSmidth opened Flowserve, Bharat Dynamics opened Flanigans, Capitec opened CPI Europe). From 2026-11-03 on, `url` opens
