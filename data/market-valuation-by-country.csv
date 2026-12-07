@@ -1,30 +1,31 @@
-# Stock market valuation by country - Fair Value Calculator (https://www.fairvalue-calculator.com) - 2026-11, as of 2026-11-01
+# Stock market valuation by country - Fair Value Calculator (https://www.fairvalue-calculator.com) - 2026-12, as of 2026-12-01
 # Free to use under CC BY 4.0 with attribution. A credit or link to https://www.fairvalue-calculator.com/stock-market-valuation-statistics is appreciated.
 country,percent_above_fair_value,upside_percent,sample_size
-"Switzerland",44.8,-31,168
-"Italy",42.6,-29.9,259
-"India",33.2,-24.9,3059
-"Finland",28.8,-22.3,150
-"Australia",27.6,-21.6,603
-"Israel",24.4,-19.6,307
-"Singapore",24,-19.3,354
-"Canada",20.9,-17.3,445
-"Sweden",20.6,-17.1,441
-"Norway",19.9,-16.6,168
-"USA",19.1,-16,4203
-"Saudi Arabia",18.7,-15.7,288
-"Germany",16.4,-14.1,569
-"Taiwan",12.9,-11.4,1642
-"Vietnam",12.6,-11.2,171
-"Thailand",11.5,-10.3,684
-"Poland",11.2,-10.1,309
-"Malaysia",8,-7.4,793
-"UK",6.1,-5.7,637
-"France",4.9,-4.6,382
-"Korea",3.8,-3.7,1507
-"South Africa",0.7,-0.7,154
-"China",-1.6,1.7,3754
-"Turkey",-1.9,1.9,405
-"Indonesia",-14.1,16.4,610
-"Brazil",-23.8,31.3,200
-"Hong Kong",-28.4,39.7,1344
+"India",49.5,-33.1,3052
+"Switzerland",41.9,-29.5,186
+"Canada",33.7,-25.2,552
+"Italy",32,-24.2,262
+"Australia",29.7,-22.9,575
+"Finland",29.5,-22.8,151
+"Israel",28.6,-22.2,346
+"Saudi Arabia",25.9,-20.6,282
+"Sweden",24.2,-19.5,428
+"Singapore",18.8,-15.8,359
+"USA",17.9,-15.1,3676
+"Norway",15.8,-13.6,168
+"Taiwan",13.6,-12,1639
+"Vietnam",10.1,-9.2,169
+"Poland",7.6,-7.1,372
+"Malaysia",6.9,-6.5,787
+"UK",6.9,-6.4,656
+"Germany",6.1,-5.7,365
+"Thailand",5.2,-5,680
+"France",4.6,-4.4,375
+"Turkey",3.2,-3.1,408
+"South Africa",0.6,-0.6,157
+"Japan",-0.4,0.4,275
+"Korea",-1.4,1.5,1500
+"China",-4.3,4.5,3843
+"Brazil",-4.7,4.9,197
+"Indonesia",-9.8,10.8,607
+"Hong Kong",-26.5,36,1205

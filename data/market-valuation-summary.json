@@ -3,242 +3,248 @@
     "url": "https://www.fairvalue-calculator.com/stock-market-valuation-statistics",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). A credit or link to https://www.fairvalue-calculator.com is appreciated.",
     "method": "Fair value estimated from multiple valuation models across 40,000+ listed stocks; \"percent_above_fair_value\" is the cap-weighted gap between price and fair value (positive = overvalued).",
-    "month": "2026-11",
-    "as_of": "2026-11-01",
+    "month": "2026-12",
+    "as_of": "2026-12-01",
     "world": {
-        "percent_above_fair_value": 13.5,
+        "percent_above_fair_value": 13.1,
         "valuation_label": "Expensive"
     },
     "by_sector": [
         {
             "name": "Utilities",
-            "percent_above_fair_value": 33.8,
-            "upside_percent": -25.3,
-            "sample_size": 625
-        },
-        {
-            "name": "Energy",
-            "percent_above_fair_value": 33.1,
-            "upside_percent": -24.8,
-            "sample_size": 792
+            "percent_above_fair_value": 39.3,
+            "upside_percent": -28.2,
+            "sample_size": 621
         },
         {
             "name": "Consumer Staples",
-            "percent_above_fair_value": 23.6,
-            "upside_percent": -19.1,
-            "sample_size": 1615
+            "percent_above_fair_value": 29.2,
+            "upside_percent": -22.6,
+            "sample_size": 1618
         },
         {
-            "name": "Industrials",
-            "percent_above_fair_value": 21.4,
-            "upside_percent": -17.6,
-            "sample_size": 4868
+            "name": "Energy",
+            "percent_above_fair_value": 26.6,
+            "upside_percent": -21,
+            "sample_size": 796
         },
         {
             "name": "Materials",
-            "percent_above_fair_value": 19.2,
-            "upside_percent": -16.1,
-            "sample_size": 2819
+            "percent_above_fair_value": 23.6,
+            "upside_percent": -19.1,
+            "sample_size": 2802
+        },
+        {
+            "name": "Industrials",
+            "percent_above_fair_value": 21.6,
+            "upside_percent": -17.7,
+            "sample_size": 4849
         },
         {
             "name": "Financials",
-            "percent_above_fair_value": 17.1,
-            "upside_percent": -14.6,
-            "sample_size": 2954
+            "percent_above_fair_value": 17.7,
+            "upside_percent": -15.1,
+            "sample_size": 2819
         },
         {
             "name": "Health Care",
-            "percent_above_fair_value": 13.8,
-            "upside_percent": -12.1,
-            "sample_size": 1771
+            "percent_above_fair_value": 17.6,
+            "upside_percent": -15,
+            "sample_size": 1744
         },
         {
             "name": "Real Estate",
-            "percent_above_fair_value": 13.4,
-            "upside_percent": -11.8,
-            "sample_size": 1639
-        },
-        {
-            "name": "Information Technology",
-            "percent_above_fair_value": 11.9,
-            "upside_percent": -10.6,
-            "sample_size": 3212
+            "percent_above_fair_value": 16.5,
+            "upside_percent": -14.2,
+            "sample_size": 1583
         },
         {
             "name": "Consumer Discretionary",
-            "percent_above_fair_value": 9.6,
-            "upside_percent": -8.8,
-            "sample_size": 3309
+            "percent_above_fair_value": 13.4,
+            "upside_percent": -11.9,
+            "sample_size": 3314
+        },
+        {
+            "name": "Information Technology",
+            "percent_above_fair_value": 5.2,
+            "upside_percent": -5,
+            "sample_size": 3194
         },
         {
             "name": "Communication Services",
-            "percent_above_fair_value": -16.8,
-            "upside_percent": 20.2,
-            "sample_size": 923
+            "percent_above_fair_value": -17,
+            "upside_percent": 20.5,
+            "sample_size": 917
         }
     ],
     "by_country": [
         {
-            "name": "Switzerland",
-            "percent_above_fair_value": 44.8,
-            "upside_percent": -31,
-            "sample_size": 168
-        },
-        {
-            "name": "Italy",
-            "percent_above_fair_value": 42.6,
-            "upside_percent": -29.9,
-            "sample_size": 259
-        },
-        {
             "name": "India",
-            "percent_above_fair_value": 33.2,
-            "upside_percent": -24.9,
-            "sample_size": 3059
+            "percent_above_fair_value": 49.5,
+            "upside_percent": -33.1,
+            "sample_size": 3052
         },
         {
-            "name": "Finland",
-            "percent_above_fair_value": 28.8,
-            "upside_percent": -22.3,
-            "sample_size": 150
-        },
-        {
-            "name": "Australia",
-            "percent_above_fair_value": 27.6,
-            "upside_percent": -21.6,
-            "sample_size": 603
-        },
-        {
-            "name": "Israel",
-            "percent_above_fair_value": 24.4,
-            "upside_percent": -19.6,
-            "sample_size": 307
-        },
-        {
-            "name": "Singapore",
-            "percent_above_fair_value": 24,
-            "upside_percent": -19.3,
-            "sample_size": 354
+            "name": "Switzerland",
+            "percent_above_fair_value": 41.9,
+            "upside_percent": -29.5,
+            "sample_size": 186
         },
         {
             "name": "Canada",
-            "percent_above_fair_value": 20.9,
-            "upside_percent": -17.3,
-            "sample_size": 445
+            "percent_above_fair_value": 33.7,
+            "upside_percent": -25.2,
+            "sample_size": 552
         },
         {
-            "name": "Sweden",
-            "percent_above_fair_value": 20.6,
-            "upside_percent": -17.1,
-            "sample_size": 441
+            "name": "Italy",
+            "percent_above_fair_value": 32,
+            "upside_percent": -24.2,
+            "sample_size": 262
         },
         {
-            "name": "Norway",
-            "percent_above_fair_value": 19.9,
-            "upside_percent": -16.6,
-            "sample_size": 168
+            "name": "Australia",
+            "percent_above_fair_value": 29.7,
+            "upside_percent": -22.9,
+            "sample_size": 575
         },
         {
-            "name": "USA",
-            "percent_above_fair_value": 19.1,
-            "upside_percent": -16,
-            "sample_size": 4203
+            "name": "Finland",
+            "percent_above_fair_value": 29.5,
+            "upside_percent": -22.8,
+            "sample_size": 151
+        },
+        {
+            "name": "Israel",
+            "percent_above_fair_value": 28.6,
+            "upside_percent": -22.2,
+            "sample_size": 346
         },
         {
             "name": "Saudi Arabia",
-            "percent_above_fair_value": 18.7,
-            "upside_percent": -15.7,
-            "sample_size": 288
+            "percent_above_fair_value": 25.9,
+            "upside_percent": -20.6,
+            "sample_size": 282
         },
         {
-            "name": "Germany",
-            "percent_above_fair_value": 16.4,
-            "upside_percent": -14.1,
-            "sample_size": 569
+            "name": "Sweden",
+            "percent_above_fair_value": 24.2,
+            "upside_percent": -19.5,
+            "sample_size": 428
+        },
+        {
+            "name": "Singapore",
+            "percent_above_fair_value": 18.8,
+            "upside_percent": -15.8,
+            "sample_size": 359
+        },
+        {
+            "name": "USA",
+            "percent_above_fair_value": 17.9,
+            "upside_percent": -15.1,
+            "sample_size": 3676
+        },
+        {
+            "name": "Norway",
+            "percent_above_fair_value": 15.8,
+            "upside_percent": -13.6,
+            "sample_size": 168
         },
         {
             "name": "Taiwan",
-            "percent_above_fair_value": 12.9,
-            "upside_percent": -11.4,
-            "sample_size": 1642
+            "percent_above_fair_value": 13.6,
+            "upside_percent": -12,
+            "sample_size": 1639
         },
         {
             "name": "Vietnam",
-            "percent_above_fair_value": 12.6,
-            "upside_percent": -11.2,
-            "sample_size": 171
-        },
-        {
-            "name": "Thailand",
-            "percent_above_fair_value": 11.5,
-            "upside_percent": -10.3,
-            "sample_size": 684
+            "percent_above_fair_value": 10.1,
+            "upside_percent": -9.2,
+            "sample_size": 169
         },
         {
             "name": "Poland",
-            "percent_above_fair_value": 11.2,
-            "upside_percent": -10.1,
-            "sample_size": 309
+            "percent_above_fair_value": 7.6,
+            "upside_percent": -7.1,
+            "sample_size": 372
         },
         {
             "name": "Malaysia",
-            "percent_above_fair_value": 8,
-            "upside_percent": -7.4,
-            "sample_size": 793
+            "percent_above_fair_value": 6.9,
+            "upside_percent": -6.5,
+            "sample_size": 787
         },
         {
             "name": "UK",
+            "percent_above_fair_value": 6.9,
+            "upside_percent": -6.4,
+            "sample_size": 656
+        },
+        {
+            "name": "Germany",
             "percent_above_fair_value": 6.1,
             "upside_percent": -5.7,
-            "sample_size": 637
+            "sample_size": 365
+        },
+        {
+            "name": "Thailand",
+            "percent_above_fair_value": 5.2,
+            "upside_percent": -5,
+            "sample_size": 680
         },
         {
             "name": "France",
-            "percent_above_fair_value": 4.9,
-            "upside_percent": -4.6,
-            "sample_size": 382
-        },
-        {
-            "name": "Korea",
-            "percent_above_fair_value": 3.8,
-            "upside_percent": -3.7,
-            "sample_size": 1507
-        },
-        {
-            "name": "South Africa",
-            "percent_above_fair_value": 0.7,
-            "upside_percent": -0.7,
-            "sample_size": 154
-        },
-        {
-            "name": "China",
-            "percent_above_fair_value": -1.6,
-            "upside_percent": 1.7,
-            "sample_size": 3754
+            "percent_above_fair_value": 4.6,
+            "upside_percent": -4.4,
+            "sample_size": 375
         },
         {
             "name": "Turkey",
-            "percent_above_fair_value": -1.9,
-            "upside_percent": 1.9,
-            "sample_size": 405
+            "percent_above_fair_value": 3.2,
+            "upside_percent": -3.1,
+            "sample_size": 408
         },
         {
-            "name": "Indonesia",
-            "percent_above_fair_value": -14.1,
-            "upside_percent": 16.4,
-            "sample_size": 610
+            "name": "South Africa",
+            "percent_above_fair_value": 0.6,
+            "upside_percent": -0.6,
+            "sample_size": 157
+        },
+        {
+            "name": "Japan",
+            "percent_above_fair_value": -0.4,
+            "upside_percent": 0.4,
+            "sample_size": 275
+        },
+        {
+            "name": "Korea",
+            "percent_above_fair_value": -1.4,
+            "upside_percent": 1.5,
+            "sample_size": 1500
+        },
+        {
+            "name": "China",
+            "percent_above_fair_value": -4.3,
+            "upside_percent": 4.5,
+            "sample_size": 3843
         },
         {
             "name": "Brazil",
-            "percent_above_fair_value": -23.8,
-            "upside_percent": 31.3,
-            "sample_size": 200
+            "percent_above_fair_value": -4.7,
+            "upside_percent": 4.9,
+            "sample_size": 197
+        },
+        {
+            "name": "Indonesia",
+            "percent_above_fair_value": -9.8,
+            "upside_percent": 10.8,
+            "sample_size": 607
         },
         {
             "name": "Hong Kong",
-            "percent_above_fair_value": -28.4,
-            "upside_percent": 39.7,
-            "sample_size": 1344
+            "percent_above_fair_value": -26.5,
+            "upside_percent": 36,
+            "sample_size": 1205
         }
     ]
 }
